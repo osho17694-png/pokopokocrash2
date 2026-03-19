@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>ぽこぽこクラッシュ</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- タイトル画面 -->
+<div id="title-screen" class="screen active">
+  <div class="title-content">
+    <h1 class="title-poko">ぽこぽこ</h1>
+    <h1 class="title-crash">CRASH</h1>
+
+    <button id="start-btn">▶ スタート</button>
+  </div>
+</div>
+
+<!-- ゲーム画面 -->
+<div id="game-screen" class="screen">
+
+  <!-- ヘッダー -->
+  <div id="game-header">
+    <div class="header-left"></div>
+
+    <div class="header-center">
+      <div class="combo-container" id="combo">
+        <div class="combo-value" id="combo-value">0</div>
+        <div class="combo-label">COMBO</div>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <button id="pause-btn">⏸</button>
+    </div>
+  </div>
+
+  <!-- キャンバス -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- フィーバー -->
+  <div id="fever-overlay" class="fever-overlay hidden"></div>
+
+</div>
+
+<!-- ポーズ -->
+<div id="pause-screen" class="screen overlay">
+  <button id="resume-btn">再開</button>
+  <button id="quit-btn">タイトルへ</button>
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
